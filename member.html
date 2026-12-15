@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Member Portal — 4orth Space</title>
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="portal/portal.css?v=202612131311" />
+</head>
+<body>
+  <header class="p-top">
+    <a href="index.html"><img src="images/logo.png" alt="4orth Space" /></a>
+    <div class="p-top-right">
+      <a href="index.html">Back to site</a>
+      <button class="link" id="signOut" hidden>Sign out</button>
+    </div>
+  </header>
+
+  <!-- ── Sign in / sign up ── -->
+  <main class="auth" id="authView" hidden>
+    <div class="auth-card">
+      <div class="notice-box" id="notConfigured" hidden>The member portal isn't connected yet. Add your Supabase details to <code>portal/config.js</code>.</div>
+      <div class="err-box" id="authErr" hidden></div>
+      <div class="notice-box" id="authMsg" hidden></div>
+
+      <form class="f" id="signInForm">
+        <div>
+          <span class="eyebrow">Member portal</span>
+          <h1>Your 4orth</h1>
+          <p class="sub" style="margin:0">Bookings, points, invoices and member events, all in one place.</p>
+        </div>
+        <div><label for="siEmail">Email</label><input type="email" id="siEmail" autocomplete="email" required /></div>
+        <div><label for="siPass">Password</label><input type="password" id="siPass" autocomplete="current-password" required /></div>
+        <button class="btn block" type="submit">Sign in</button>
+        <p class="switch"><a data-view="forgot">Forgot your password?</a></p>
+        <p class="switch" style="margin-top:0">New here? <a data-view="signUp">Create a member account</a></p>
+      </form>
+
+      <form class="f" id="signUpForm" hidden>
+        <div>
+          <span class="eyebrow">Member portal</span>
+          <h1>Apply for membership</h1>
+          <p class="sub" style="margin:0">Create your account to apply. Once our team approves you and your membership fee is paid, you'll get your member number and full access.</p>
+        </div>
+        <div><label for="suName">Full name</label><input type="text" id="suName" autocomplete="name" required minlength="2" /></div>
+        <div><label for="suEmail">Email</label><input type="email" id="suEmail" autocomplete="email" required /></div>
+        <div><label for="suPhone">Phone / WhatsApp</label><input type="tel" id="suPhone" autocomplete="tel" placeholder="+234 …" required /></div>
+        <div><label for="suPass">Password</label><input type="password" id="suPass" autocomplete="new-password" required minlength="8" placeholder="At least 8 characters" /></div>
+        <button class="btn block" type="submit">Create account</button>
+        <p class="switch">Already a member? <a data-view="signIn">Sign in</a></p>
+      </form>
+
+      <form class="f" id="forgotForm" hidden>
+        <div>
+          <span class="eyebrow">Member portal</span>
+          <h1>Reset your password</h1>
+          <p class="sub" style="margin:0">We'll email you a link to choose a new one.</p>
+        </div>
+        <div><label for="fpEmail">Email</label><input type="email" id="fpEmail" autocomplete="email" required /></div>
+        <button class="btn block" type="submit">Send reset link</button>
+        <p class="switch"><a data-view="signIn">Back to sign in</a></p>
+      </form>
+
+      <form class="f" id="newPassForm" hidden>
+        <div>
+          <span class="eyebrow">Member portal</span>
+          <h1>Choose a new password</h1>
+        </div>
+        <div><label for="npPass">New password</label><input type="password" id="npPass" autocomplete="new-password" required minlength="8" /></div>
+        <button class="btn block" type="submit">Save password</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- ── Not a member (e.g. a staff account) ── -->
+  <main class="auth" id="notMemberView" hidden>
+    <div class="auth-card">
+      <span class="eyebrow">Member portal</span>
+      <h1>No member profile</h1>
+      <p class="sub">This account doesn't have a member profile. If you work at 4orth, use the <a href="staff.html">staff portal</a>.</p>
+      <button class="btn ghost" id="notMemberOut">Sign out</button>
+    </div>
+  </main>
+
+  <!-- ── Waiting for approval ── -->
+  <main class="auth" id="memPendingView" hidden>
+    <div class="auth-card">
+      <span class="eyebrow">Member portal</span>
+      <h1 id="memPendingTitle">Thanks for applying</h1>
+      <p class="sub" id="memPendingText"></p>
+      <a class="btn block" id="memPendingWa" target="_blank" rel="noopener" href="https://wa.me/2349112222501?text=Hi%204orth%2C%20I%27ve%20applied%20for%20membership%20on%20the%20website.">Message us on WhatsApp</a>
+      <button class="btn ghost" id="memPendingOut" style="margin-top:10px">Sign out</button>
+    </div>
+  </main>
+
+  <!-- ── Portal ── -->
+  <main class="app" id="appView" hidden>
+    <div id="head"></div>
+    <nav class="tabs" id="tabs">
+      <button data-tab="overview" class="on">Overview</button>
+      <button data-tab="planner">Planner</button>
+      <button data-tab="calendar">Calendar</button>
+      <button data-tab="bookings">Bookings</button>
+      <button data-tab="invoices">Invoices</button>
+      <button data-tab="rewards">Rewards</button>
+      <button data-tab="events">Classes &amp; events</button>
+      <button data-tab="documents">Documents</button>
+      <button data-tab="profile">Profile</button>
+    </nav>
+    <section class="tab-panel" id="tab-overview"></section>
+    <section class="tab-panel" id="tab-planner" hidden></section>
+    <section class="tab-panel" id="tab-calendar" hidden></section>
+    <section class="tab-panel" id="tab-bookings" hidden></section>
+    <section class="tab-panel" id="tab-invoices" hidden></section>
+    <section class="tab-panel" id="tab-rewards" hidden></section>
+    <section class="tab-panel" id="tab-events" hidden></section>
+    <section class="tab-panel" id="tab-documents" hidden></section>
+    <section class="tab-panel" id="tab-profile" hidden></section>
+  </main>
+
+  <div class="loading" id="loadingView">Loading…</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/dist/umd/supabase.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js" integrity="sha384-8FWZA6BGMXhsfO+BLtrJK0We6gg5o1JyO8xQm6peWDEUs17ACA5ziE/NIAkl9z2k" crossorigin="anonymous"></script>
+  <script src="portal/config.js?v=202612131311"></script>
+  <script src="portal/portal.js?v=202612131311"></script>
+  <script src="portal/member.js?v=202612131311"></script>
+</body>
+</html>

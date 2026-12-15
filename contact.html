@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Contact — 4orth Space, Guzape, Abuja</title>
+  <meta name="description" content="Get in touch with 4orth Space in Guzape, Abuja: WhatsApp, email or visit." />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css?v=202612131311" />
+</head>
+<body class="page">
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-left">
+      <a href="index.html" class="nav-logo"><img src="images/logo.png" alt="4orth Space" /></a>
+      <ul class="nav-left-links">
+        <li><a href="about.html">Who are we?</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <ul class="nav-right-links">
+        <li><a href="founding.html">Founding 40</a></li>
+        <li><a href="memberships.html">Memberships</a></li>
+        <li><a href="spaces.html">Spaces</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="member.html">Member</a></li>
+        <li><a href="staff.html">Staff</a></li>
+      </ul>
+    </div>
+    <div class="nav-hamburger" onclick="toggleMenu(this)">
+      <span></span><span></span><span></span>
+    </div>
+    <!-- Mobile menu (inside nav so position:absolute works on iOS) -->
+    <div class="nav-mobile-menu" id="mobileMenu">
+      <a href="about.html" onclick="closeMobileMenu()">Who are we?</a>
+      <a href="founding.html" onclick="closeMobileMenu()">Founding 40</a>
+      <a href="memberships.html" onclick="closeMobileMenu()">Memberships</a>
+      <a href="spaces.html" onclick="closeMobileMenu()">Spaces</a>
+      <a href="services.html" onclick="closeMobileMenu()">Services</a>
+      <a href="classes.html" onclick="closeMobileMenu()">Classes</a>
+      <a href="contact.html" onclick="closeMobileMenu()">Contact</a>
+      <a href="member.html">Member</a>
+      <a href="staff.html">Staff</a>
+    </div>
+  </nav>
+
+  <main>
+  <!-- CONTACT -->
+  <section id="contact" style="">
+    <div class="contact-inner">
+      <div>
+        <span class="section-eyebrow">Get in touch</span>
+        <h2 class="section-title">Book a space or<br/><em>say hello</em></h2>
+        <p class="section-body" style="margin-bottom:40px;">Whether you want to book a space, explore a community partnership, or just find out more — we'd love to hear from you.</p>
+        <div class="contact-detail">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Headquarters</div>
+            <div class="contact-value">Guzape, Abuja, Nigeria</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">contact@4orthspace.com</div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.37 2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l1.14-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">
+              <a href="https://wa.me/2349112222501" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">+234 911 222 2501</a>
+              <span style="font-size:11px;color:var(--muted);margin-left:6px;">WhatsApp</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="email" name="email" placeholder="Email address (optional)" />
+        </div>
+        <input type="tel" name="phone" placeholder="Phone number (optional)" />
+        <select name="interest" required>
+          <option value="" disabled selected>I'm interested in…</option>
+          <option>Booking the Flexible Space</option>
+          <option>Booking the whole venue (full day)</option>
+          <option>Booking the Conference Room</option>
+          <option>The Founding 40</option>
+          <option>Membership</option>
+          <option>Self-defence classes</option>
+          <option>Partnership or collaboration</option>
+          <option>Something else</option>
+        </select>
+        <textarea name="message" placeholder="Tell us a bit more…"></textarea>
+        <button type="submit" class="form-submit">Send on WhatsApp →</button>
+        <p style="font-size:12px;opacity:.6;margin-top:10px">Opens WhatsApp with your message ready to send.</p>
+      </form>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <div style="display:flex;align-items:center;gap:24px;margin-bottom:14px;">
+            <div><img src="images/logo.png" alt="4orth Space" style="height:44px;width:auto;display:block;filter:brightness(0) invert(1);opacity:0.9;" /></div>
+            <div style="width:1px;height:48px;background:rgba(255,255,255,0.15);"></div>
+            <img src="images/logo-secondary.png" alt="4orth" style="height:64px;width:auto;display:block;opacity:0.9;filter:brightness(0) invert(1);" />
+          </div>
+          <p class="footer-brand-desc">A social responsibility and impact house with HQ in Guzape, Abuja. A place for people who want to change things; and for people who just need a space.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Navigate</div>
+          <ul class="footer-links">
+            <li><a href="about.html">Who are we?</a></li>
+            <li><a href="founding.html">Founding 40</a></li>
+            <li><a href="memberships.html">Memberships</a></li>
+            <li><a href="spaces.html">Spaces</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="classes.html">Classes</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Spaces</div>
+          <ul class="footer-links">
+            <li><a href="spaces.html">Flexible Space</a></li>
+            <li><a href="spaces.html">Whole venue</a></li>
+            <li><a href="spaces.html">Conference Room</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <ul class="footer-links">
+            <li><a href="mailto:contact@4orthspace.com">contact@4orthspace.com</a></li>
+            <li><a href="tel:+2349112222501">+234 911 222 2501</a></li>
+            <li><a href="contact.html">Guzape, Abuja</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Portals</div>
+          <ul class="footer-links">
+            <li><a href="member.html">Member</a></li>
+            <li><a href="staff.html">Staff</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 4orth Space. All rights reserved.</span>
+        <span>Abuja &nbsp;|&nbsp; London</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/dist/umd/supabase.js"></script>
+  <script src="portal/config.js?v=202612131311"></script>
+  <script src="portal/portal.js?v=202612131311"></script>
+  <script src="assets/site.js?v=202612131311"></script>
+</body>
+</html>

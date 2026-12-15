@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Spaces — 4orth Space, Guzape, Abuja</title>
+  <meta name="description" content="Book the Flexible Space, the whole venue or the Conference Room at 4orth Space." />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css?v=202612131311" />
+</head>
+<body class="page">
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-left">
+      <a href="index.html" class="nav-logo"><img src="images/logo.png" alt="4orth Space" /></a>
+      <ul class="nav-left-links">
+        <li><a href="about.html">Who are we?</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <ul class="nav-right-links">
+        <li><a href="founding.html">Founding 40</a></li>
+        <li><a href="memberships.html">Memberships</a></li>
+        <li><a href="spaces.html" class="active">Spaces</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="member.html">Member</a></li>
+        <li><a href="staff.html">Staff</a></li>
+      </ul>
+    </div>
+    <div class="nav-hamburger" onclick="toggleMenu(this)">
+      <span></span><span></span><span></span>
+    </div>
+    <!-- Mobile menu (inside nav so position:absolute works on iOS) -->
+    <div class="nav-mobile-menu" id="mobileMenu">
+      <a href="about.html" onclick="closeMobileMenu()">Who are we?</a>
+      <a href="founding.html" onclick="closeMobileMenu()">Founding 40</a>
+      <a href="memberships.html" onclick="closeMobileMenu()">Memberships</a>
+      <a href="spaces.html" onclick="closeMobileMenu()">Spaces</a>
+      <a href="services.html" onclick="closeMobileMenu()">Services</a>
+      <a href="classes.html" onclick="closeMobileMenu()">Classes</a>
+      <a href="contact.html" onclick="closeMobileMenu()">Contact</a>
+      <a href="member.html">Member</a>
+      <a href="staff.html">Staff</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- SPACES -->
+  <section id="spaces" style="background:var(--cream);padding:80px 0 64px;">
+    <div style="max-width:1100px;margin:0 auto;padding:0 40px;">
+
+      <!-- Header -->
+      <div style="margin-bottom:56px;">
+        <span class="section-eyebrow">Bookable Spaces</span>
+        <h2 style="font-family:var(--serif);font-size:clamp(2rem,3.5vw,3rem);font-weight:400;color:var(--text);margin:12px 0 16px;line-height:1.2;">The right space,<br/><em>for whatever you need.</em></h2>
+        <p style="color:var(--muted);font-size:1rem;line-height:1.8;max-width:520px;">Every space is open to members and non-members. Book by the hour, half day or full day: on WhatsApp, or in the Members Portal if you're a member.</p>
+      </div>
+
+      <!-- Cards -->
+      <div class="spaces-cards-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+
+        <!-- Flexible Space -->
+        <div style="background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;">
+          <div style="height:240px;overflow:hidden;">
+            <img src="images/flexible-room.webp" alt="Flexible Space" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <div style="padding:28px;display:flex;flex-direction:column;flex:1;">
+            <h3 style="font-family:var(--serif);font-size:1.3rem;font-weight:400;color:var(--text);margin:0 0 10px;">Flexible Space</h3>
+            <p style="color:var(--muted);font-size:0.9rem;line-height:1.75;margin:0 0 20px;flex:1;">A bright, open and adaptable space designed for private classes, workshops, training sessions, gatherings and events. With a flexible layout that can be configured to suit your needs, 4orth Space provides the perfect setting to bring people together, exchange ideas and create meaningful experiences.</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px;">
+              <span style="font-size:0.78rem;background:var(--cream-mid);color:var(--text);padding:5px 12px;border-radius:100px;">₦20,000 / hour · 2 hr min</span>
+              <span style="font-size:0.78rem;background:var(--cream-mid);color:var(--text);padding:5px 12px;border-radius:100px;">Half day ₦75,000</span>
+              <span style="font-size:0.78rem;background:var(--cream-mid);color:var(--text);padding:5px 12px;border-radius:100px;">Full day ₦130,000</span>
+            </div>
+            <a href="https://wa.me/2349112222501?text=Hi%204orth!%20I'd%20like%20to%20book%20the%20Flexible%20Space." target="_blank" class="btn-primary" style="display:block;text-align:center;background:var(--brand-dark);color:#fff;border-color:var(--brand-dark);">Book via WhatsApp</a>
+            <p style="text-align:center;font-size:0.8rem;color:var(--muted);margin:12px 0 0;">Member? Book in the <a href="member.html" style="color:var(--brand);text-decoration:underline;text-underline-offset:3px;">Members Portal</a></p>
+          </div>
+        </div>
+
+        <!-- Open / Café Space -->
+        <div style="background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;">
+          <div style="height:240px;overflow:hidden;">
+            <img src="images/cafe-space.webp?v=2" alt="The lobby at 4orth Space, with sheer curtains and armchairs" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <div style="padding:28px;display:flex;flex-direction:column;flex:1;">
+            <h3 style="font-family:var(--serif);font-size:1.3rem;font-weight:400;color:var(--text);margin:0 0 10px;">Whole venue</h3>
+            <p style="color:var(--muted);font-size:0.9rem;line-height:1.75;margin:0 0 20px;flex:1;">Enjoy exclusive use of 4orth Space's lobby and café for the day. From the walk-in communal space to the café, the flexible setting is ideal for brand activations, private events, intimate gatherings and experiences designed around your vision.</p>
+            <div style="background:var(--cream-mid);border-radius:10px;padding:12px 16px;margin-bottom:24px;">
+              <p style="font-size:0.82rem;color:var(--muted);margin:0;line-height:1.6;"><strong style="color:var(--text);">Full day bookings only.</strong> Booking this space closes 4orth Space to the public for the day.</p>
+            </div>
+            <a href="https://wa.me/2349112222501?text=Hi%204orth!%20I'd%20like%20to%20book%20the%20whole%20venue%20for%20a%20full%20day." target="_blank" class="btn-primary" style="display:block;text-align:center;background:var(--brand-dark);color:#fff;border-color:var(--brand-dark);">Book via WhatsApp</a>
+            <p style="text-align:center;font-size:0.8rem;color:var(--muted);margin:12px 0 0;">Member? Book in the <a href="member.html" style="color:var(--brand);text-decoration:underline;text-underline-offset:3px;">Members Portal</a></p>
+          </div>
+        </div>
+
+        <!-- Conference / Meeting Room -->
+        <div style="background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;">
+          <div style="height:240px;overflow:hidden;">
+            <img src="images/meeting-room.webp" alt="Conference Room" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <div style="padding:28px;display:flex;flex-direction:column;flex:1;">
+            <h3 style="font-family:var(--serif);font-size:1.3rem;font-weight:400;color:var(--text);margin:0 0 10px;">Conference Room</h3>
+            <p style="color:var(--muted);font-size:0.9rem;line-height:1.75;margin:0 0 20px;flex:1;">A glass-walled meeting room with panoramic views of Abuja. Perfect for team sessions, client meetings, strategy days, and board discussions.</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px;">
+              <span style="font-size:0.78rem;background:var(--cream-mid);color:var(--text);padding:5px 12px;border-radius:100px;">₦25,000 / hour</span>
+              <span style="font-size:0.78rem;background:var(--cream-mid);color:var(--text);padding:5px 12px;border-radius:100px;">Half day ₦90,000</span>
+              <span style="font-size:0.78rem;background:var(--cream-mid);color:var(--text);padding:5px 12px;border-radius:100px;">Full day ₦160,000</span>
+            </div>
+            <a href="https://wa.me/2349112222501?text=Hi%204orth!%20I'd%20like%20to%20book%20the%20Conference%20Room." target="_blank" class="btn-primary" style="display:block;text-align:center;background:var(--brand-dark);color:#fff;border-color:var(--brand-dark);">Book via WhatsApp</a>
+            <p style="text-align:center;font-size:0.8rem;color:var(--muted);margin:12px 0 0;">Member? Book in the <a href="member.html" style="color:var(--brand);text-decoration:underline;text-underline-offset:3px;">Members Portal</a></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <div style="display:flex;align-items:center;gap:24px;margin-bottom:14px;">
+            <div><img src="images/logo.png" alt="4orth Space" style="height:44px;width:auto;display:block;filter:brightness(0) invert(1);opacity:0.9;" /></div>
+            <div style="width:1px;height:48px;background:rgba(255,255,255,0.15);"></div>
+            <img src="images/logo-secondary.png" alt="4orth" style="height:64px;width:auto;display:block;opacity:0.9;filter:brightness(0) invert(1);" />
+          </div>
+          <p class="footer-brand-desc">A social responsibility and impact house with HQ in Guzape, Abuja. A place for people who want to change things; and for people who just need a space.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Navigate</div>
+          <ul class="footer-links">
+            <li><a href="about.html">Who are we?</a></li>
+            <li><a href="founding.html">Founding 40</a></li>
+            <li><a href="memberships.html">Memberships</a></li>
+            <li><a href="spaces.html">Spaces</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="classes.html">Classes</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Spaces</div>
+          <ul class="footer-links">
+            <li><a href="spaces.html">Flexible Space</a></li>
+            <li><a href="spaces.html">Whole venue</a></li>
+            <li><a href="spaces.html">Conference Room</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <ul class="footer-links">
+            <li><a href="mailto:contact@4orthspace.com">contact@4orthspace.com</a></li>
+            <li><a href="tel:+2349112222501">+234 911 222 2501</a></li>
+            <li><a href="contact.html">Guzape, Abuja</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Portals</div>
+          <ul class="footer-links">
+            <li><a href="member.html">Member</a></li>
+            <li><a href="staff.html">Staff</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 4orth Space. All rights reserved.</span>
+        <span>Abuja &nbsp;|&nbsp; London</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/dist/umd/supabase.js"></script>
+  <script src="portal/config.js?v=202612131311"></script>
+  <script src="portal/portal.js?v=202612131311"></script>
+  <script src="assets/site.js?v=202612131311"></script>
+</body>
+</html>
