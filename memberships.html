@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Memberships — 4orth Space, Guzape, Abuja</title>
+  <meta name="description" content="Resident and Signature memberships at 4orth Space, Guzape, Abuja." />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css?v=202612171347" />
+</head>
+<body class="page">
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-left">
+      <a href="index.html" class="nav-logo"><img src="images/logo.png" alt="4orth Space" /></a>
+      <ul class="nav-left-links">
+        <li><a href="about.html">Who are we?</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <ul class="nav-right-links">
+        <li><a href="founding.html">Founding 40</a></li>
+        <li><a href="memberships.html" class="active">Memberships</a></li>
+        <li><a href="spaces.html">Spaces</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="member.html">Member</a></li>
+        <li><a href="staff.html">Staff</a></li>
+      </ul>
+    </div>
+    <div class="nav-hamburger" onclick="toggleMenu(this)">
+      <span></span><span></span><span></span>
+    </div>
+    <!-- Mobile menu (inside nav so position:absolute works on iOS) -->
+    <div class="nav-mobile-menu" id="mobileMenu">
+      <a href="about.html" onclick="closeMobileMenu()">Who are we?</a>
+      <a href="founding.html" onclick="closeMobileMenu()">Founding 40</a>
+      <a href="memberships.html" onclick="closeMobileMenu()">Memberships</a>
+      <a href="spaces.html" onclick="closeMobileMenu()">Spaces</a>
+      <a href="services.html" onclick="closeMobileMenu()">Services</a>
+      <a href="classes.html" onclick="closeMobileMenu()">Classes</a>
+      <a href="contact.html" onclick="closeMobileMenu()">Contact</a>
+      <a href="member.html">Member</a>
+      <a href="staff.html">Staff</a>
+    </div>
+  </nav>
+
+  <main>
+  <!-- MEMBERSHIPS -->
+  <section id="memberships" style="background:var(--cream-mid);padding:88px 40px 88px;">
+    <div style="max-width:1100px;margin:0 auto;">
+      <div style="margin-bottom:48px;">
+        <span class="section-eyebrow">Memberships</span>
+        <h2 style="font-family:var(--serif);font-size:clamp(2rem,3.5vw,3rem);font-weight:400;color:var(--text);margin:12px 0 16px;line-height:1.2;">Work from here,<br/><em>your way.</em></h2>
+        <p style="color:var(--muted);font-size:1rem;line-height:1.8;max-width:560px;margin:0;">As an opening offer, the first forty people to register work from 4orth Space free for a limited time. Resident and Signature memberships are open to everyone.</p>
+      </div>
+
+      <div class="membership-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+
+        <!-- Founding 40 -->
+        <div style="background:var(--brand-dark);border-radius:16px;padding:32px 28px;display:flex;flex-direction:column;">
+          <span style="align-self:flex-start;background:var(--tan);color:var(--brand-dark);font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:5px 12px;border-radius:100px;margin-bottom:20px;">Opening offer</span>
+          <h3 style="font-family:var(--serif);font-size:1.5rem;font-weight:400;color:#fff;margin:0 0 6px;">Founding 40</h3>
+          <p style="font-size:1.6rem;color:var(--tan);font-family:var(--serif);margin:0 0 20px;">Free <span style="font-size:0.85rem;font-family:var(--font-body);color:rgba(255,255,255,0.6);">for a limited time</span></p>
+          <ul class="membership-list membership-list-dark">
+            <li>Hot desk: book a table when you come in</li>
+            <li>Unlimited Wi-Fi</li>
+            <li>Food and drinks from the bar</li>
+            <li>Help shape the space</li>
+            <li>First 40 to register only</li>
+          </ul>
+          <a href="founding.html" style="display:block;text-align:center;background:var(--tan);color:var(--brand-dark);font-size:14px;font-weight:600;padding:13px;border-radius:8px;text-decoration:none;margin-top:auto;">Claim a seat</a>
+        </div>
+
+        <!-- Resident -->
+        <div style="background:#fff;border:1px solid var(--border);border-radius:16px;padding:32px 28px;display:flex;flex-direction:column;">
+          <span style="align-self:flex-start;background:var(--cream-mid);color:var(--muted);font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:5px 12px;border-radius:100px;margin-bottom:20px;">Monthly</span>
+          <h3 style="font-family:var(--serif);font-size:1.5rem;font-weight:400;color:var(--text);margin:0 0 6px;">Resident</h3>
+          <p style="font-size:1.6rem;color:var(--brand-dark);font-family:var(--serif);margin:0 0 20px;">₦45,000 <span style="font-size:0.85rem;font-family:var(--font-body);color:var(--muted);">/ month</span></p>
+          <ul class="membership-list">
+            <li>Any open hot desk, first come</li>
+            <li>2 hrs of meeting room / month</li>
+            <li>Private lounge, café &amp; events access</li>
+            <li>Printing &amp; mail handling</li>
+          </ul>
+          <a href="https://wa.me/2349112222501?text=Hi%204orth!%20I'd%20like%20to%20hear%20about%20the%20Resident%20membership." target="_blank" rel="noopener" style="display:block;text-align:center;background:var(--brand-dark);color:#fff;font-size:14px;font-weight:500;padding:13px;border-radius:8px;text-decoration:none;margin-top:auto;">Join on WhatsApp</a>
+        </div>
+
+        <!-- Signature -->
+        <div style="background:#fff;border:1px solid var(--border);border-radius:16px;padding:32px 28px;display:flex;flex-direction:column;">
+          <span style="align-self:flex-start;background:var(--cream-mid);color:var(--muted);font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;padding:5px 12px;border-radius:100px;margin-bottom:20px;">Monthly</span>
+          <h3 style="font-family:var(--serif);font-size:1.5rem;font-weight:400;color:var(--text);margin:0 0 6px;">Signature</h3>
+          <p style="font-size:1.6rem;color:var(--brand-dark);font-family:var(--serif);margin:0 0 20px;">₦85,000 <span style="font-size:0.85rem;font-family:var(--font-body);color:var(--muted);">/ month</span></p>
+          <ul class="membership-list">
+            <li>Everything in Resident</li>
+            <li>Dedicated desk &amp; lockable storage</li>
+            <li>4 hrs of meeting room / month</li>
+            <li>2 workshop passes</li>
+          </ul>
+          <a href="https://wa.me/2349112222501?text=Hi%204orth!%20I'd%20like%20to%20hear%20about%20the%20Signature%20membership." target="_blank" rel="noopener" style="display:block;text-align:center;background:var(--brand-dark);color:#fff;font-size:14px;font-weight:500;padding:13px;border-radius:8px;text-decoration:none;margin-top:auto;">Join on WhatsApp</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <div style="display:flex;align-items:center;gap:24px;margin-bottom:14px;">
+            <div><img src="images/logo.png" alt="4orth Space" style="height:44px;width:auto;display:block;filter:brightness(0) invert(1);opacity:0.9;" /></div>
+            <div style="width:1px;height:48px;background:rgba(255,255,255,0.15);"></div>
+            <img src="images/logo-secondary.png" alt="4orth" style="height:64px;width:auto;display:block;opacity:0.9;filter:brightness(0) invert(1);" />
+          </div>
+          <p class="footer-brand-desc">A social responsibility and impact house with HQ in Guzape, Abuja. A place for people who want to change things; and for people who just need a space.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Navigate</div>
+          <ul class="footer-links">
+            <li><a href="about.html">Who are we?</a></li>
+            <li><a href="founding.html">Founding 40</a></li>
+            <li><a href="memberships.html">Memberships</a></li>
+            <li><a href="spaces.html">Spaces</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="classes.html">Classes</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Spaces</div>
+          <ul class="footer-links">
+            <li><a href="spaces.html">Flexible Space</a></li>
+            <li><a href="spaces.html">Whole venue</a></li>
+            <li><a href="spaces.html">Conference Room</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <ul class="footer-links">
+            <li><a href="mailto:contact@4orthspace.com">contact@4orthspace.com</a></li>
+            <li><a href="tel:+2349112222501">+234 911 222 2501</a></li>
+            <li><a href="contact.html">Guzape, Abuja</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Portals</div>
+          <ul class="footer-links">
+            <li><a href="member.html">Member</a></li>
+            <li><a href="staff.html">Staff</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 4orth Space. All rights reserved.</span>
+        <span>Abuja &nbsp;|&nbsp; London</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/dist/umd/supabase.js"></script>
+  <script src="portal/config.js?v=202612171347"></script>
+  <script src="portal/portal.js?v=202612171347"></script>
+  <script src="assets/site.js?v=202612171347"></script>
+</body>
+</html>

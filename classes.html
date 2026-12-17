@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Self-defence classes — 4orth Space, Guzape, Abuja</title>
+  <meta name="description" content="Self-defence classes at 4orth Space, Guzape, Abuja: 6:30pm to 7:30pm in groups of six. Register for a free first class." />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css?v=202612171347" />
+</head>
+<body class="page">
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-left">
+      <a href="index.html" class="nav-logo"><img src="images/logo.png" alt="4orth Space" /></a>
+      <ul class="nav-left-links">
+        <li><a href="about.html">Who are we?</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <ul class="nav-right-links">
+        <li><a href="founding.html">Founding 40</a></li>
+        <li><a href="memberships.html">Memberships</a></li>
+        <li><a href="spaces.html">Spaces</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="classes.html" class="active">Classes</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="member.html">Member</a></li>
+        <li><a href="staff.html">Staff</a></li>
+      </ul>
+    </div>
+    <div class="nav-hamburger" onclick="toggleMenu(this)">
+      <span></span><span></span><span></span>
+    </div>
+    <!-- Mobile menu (inside nav so position:absolute works on iOS) -->
+    <div class="nav-mobile-menu" id="mobileMenu">
+      <a href="about.html" onclick="closeMobileMenu()">Who are we?</a>
+      <a href="founding.html" onclick="closeMobileMenu()">Founding 40</a>
+      <a href="memberships.html" onclick="closeMobileMenu()">Memberships</a>
+      <a href="spaces.html" onclick="closeMobileMenu()">Spaces</a>
+      <a href="services.html" onclick="closeMobileMenu()">Services</a>
+      <a href="classes.html" onclick="closeMobileMenu()">Classes</a>
+      <a href="contact.html" onclick="closeMobileMenu()">Contact</a>
+      <a href="member.html">Member</a>
+      <a href="staff.html">Staff</a>
+    </div>
+  </nav>
+
+  <main>
+  <!-- CLASSES -->
+  <section id="classes" style="background:var(--cream);padding:80px 40px;">
+    <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start;" class="classes-grid">
+      <div>
+        <span class="section-eyebrow">Self-defence</span>
+        <h2 class="section-title">Learn to protect <em>yourself</em></h2>
+        <p class="section-body" style="margin-bottom:24px;">Practical, confidence-building self-defence classes for all levels, in small groups of six so everyone gets attention from the instructor.</p>
+        <ul class="membership-list">
+          <li class="founding-perk"><span>✓</span><span><b>Your first class is free.</b> Register below, no membership needed</span></li>
+          <li class="founding-perk"><span>✓</span><span><b>6:30pm to 7:30pm</b>, dates announced soon</span></li>
+          <li class="founding-perk"><span>✓</span><span>Small groups of <b>6</b></span></li>
+          <li class="founding-perk"><span>✓</span><span>Then <b>₦15,000</b> per class</span></li>
+          <li class="founding-perk"><span>✓</span><span>Members save: <b>10%</b> for Resident, <b>20%</b> for Signature</span></li>
+        </ul>
+      </div>
+      <div class="fc-card" id="freeClass">
+        <span class="fc-tag">Free</span>
+        <h3>Try a class on us</h3>
+        <p class="fc-lead" id="fcLead">Register for a free self-defence class, 6:30pm to 7:30pm in a group of six. Dates will be announced soon: register now and we'll message you on WhatsApp to pick your date.</p>
+        <form id="fcForm" novalidate>
+          <div id="fcDateBox" hidden>
+            <label for="fcClass">Class date</label>
+            <select id="fcClass"></select>
+          </div>
+          <label for="fcName">Full name</label>
+          <input id="fcName" type="text" autocomplete="name" maxlength="120" required />
+          <label for="fcPhone">WhatsApp number</label>
+          <input id="fcPhone" type="tel" autocomplete="tel" placeholder="+234 …" maxlength="30" required />
+          <label for="fcEmail">Email <span class="fc-opt">(optional)</span></label>
+          <input id="fcEmail" type="email" autocomplete="email" maxlength="200" />
+          <p class="fc-err" id="fcErr" role="alert" hidden></p>
+          <button type="submit" class="btn-primary fc-btn" id="fcBtn">Register for my free class</button>
+          <p class="fc-small">One free class per person. Wear comfortable clothes and bring water.</p>
+        </form>
+        <div class="fc-done" id="fcDone" hidden>
+          <div class="fc-tick">✓</div>
+          <h3>You're registered</h3>
+          <p id="fcDoneText"></p>
+          <p class="fc-small" id="fcDoneSmall">We'll message you on WhatsApp before the class. Can't make it? Let us know on <a href="https://wa.me/2349112222501" target="_blank" rel="noopener">WhatsApp</a> so someone else can have the place.</p>
+        </div>
+        <p class="fc-members">Already a member? <a href="member.html">Book in the Members Portal</a></p>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <div style="display:flex;align-items:center;gap:24px;margin-bottom:14px;">
+            <div><img src="images/logo.png" alt="4orth Space" style="height:44px;width:auto;display:block;filter:brightness(0) invert(1);opacity:0.9;" /></div>
+            <div style="width:1px;height:48px;background:rgba(255,255,255,0.15);"></div>
+            <img src="images/logo-secondary.png" alt="4orth" style="height:64px;width:auto;display:block;opacity:0.9;filter:brightness(0) invert(1);" />
+          </div>
+          <p class="footer-brand-desc">A social responsibility and impact house with HQ in Guzape, Abuja. A place for people who want to change things; and for people who just need a space.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Navigate</div>
+          <ul class="footer-links">
+            <li><a href="about.html">Who are we?</a></li>
+            <li><a href="founding.html">Founding 40</a></li>
+            <li><a href="memberships.html">Memberships</a></li>
+            <li><a href="spaces.html">Spaces</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="classes.html">Classes</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Spaces</div>
+          <ul class="footer-links">
+            <li><a href="spaces.html">Flexible Space</a></li>
+            <li><a href="spaces.html">Whole venue</a></li>
+            <li><a href="spaces.html">Conference Room</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <ul class="footer-links">
+            <li><a href="mailto:contact@4orthspace.com">contact@4orthspace.com</a></li>
+            <li><a href="tel:+2349112222501">+234 911 222 2501</a></li>
+            <li><a href="contact.html">Guzape, Abuja</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Portals</div>
+          <ul class="footer-links">
+            <li><a href="member.html">Member</a></li>
+            <li><a href="staff.html">Staff</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 4orth Space. All rights reserved.</span>
+        <span>Abuja &nbsp;|&nbsp; London</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/dist/umd/supabase.js"></script>
+  <script src="portal/config.js?v=202612171347"></script>
+  <script src="portal/portal.js?v=202612171347"></script>
+  <script src="assets/site.js?v=202612171347"></script>
+</body>
+</html>
