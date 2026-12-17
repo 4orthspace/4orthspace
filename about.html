@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Who we are — 4orth Space, Guzape, Abuja</title>
+  <meta name="description" content="Who we are: 4orth Space is a creative social impact space in Guzape, Abuja." />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css?v=202612171315" />
+</head>
+<body class="page">
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-left">
+      <a href="index.html" class="nav-logo"><img src="images/logo.png" alt="4orth Space" /></a>
+      <ul class="nav-left-links">
+        <li><a href="about.html" class="active">Who are we?</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <ul class="nav-right-links">
+        <li><a href="founding.html">Founding 40</a></li>
+        <li><a href="memberships.html">Memberships</a></li>
+        <li><a href="spaces.html">Spaces</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="member.html">Member</a></li>
+        <li><a href="staff.html">Staff</a></li>
+      </ul>
+    </div>
+    <div class="nav-hamburger" onclick="toggleMenu(this)">
+      <span></span><span></span><span></span>
+    </div>
+    <!-- Mobile menu (inside nav so position:absolute works on iOS) -->
+    <div class="nav-mobile-menu" id="mobileMenu">
+      <a href="about.html" onclick="closeMobileMenu()">Who are we?</a>
+      <a href="founding.html" onclick="closeMobileMenu()">Founding 40</a>
+      <a href="memberships.html" onclick="closeMobileMenu()">Memberships</a>
+      <a href="spaces.html" onclick="closeMobileMenu()">Spaces</a>
+      <a href="services.html" onclick="closeMobileMenu()">Services</a>
+      <a href="classes.html" onclick="closeMobileMenu()">Classes</a>
+      <a href="contact.html" onclick="closeMobileMenu()">Contact</a>
+      <a href="member.html">Member</a>
+      <a href="staff.html">Staff</a>
+    </div>
+  </nav>
+
+  <main>
+  <!-- ABOUT & COMMUNITY -->
+  <section id="about" style="background:var(--brand-dark);padding:88px 40px 80px;">
+    <div style="max-width:1100px;margin:0 auto;">
+
+      <!-- Eyebrow -->
+      <span class="section-eyebrow" style="color:var(--tan);background:rgba(255,255,255,0.08);">Who are we?</span>
+
+      <!-- Headline + intro paragraph -->
+      <div class="about-headline-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end;margin-top:28px;padding-bottom:56px;border-bottom:1px solid rgba(255,255,255,0.1);">
+        <h2 style="font-family:var(--serif);font-size:clamp(2.4rem,4.2vw,3.6rem);font-weight:400;color:#fff;line-height:1.12;margin:0;">Creative social<br/><em style="color:var(--tan);">impact space.</em></h2>
+        <div>
+          <p style="font-size:1.05rem;color:rgba(255,255,255,0.82);line-height:1.85;margin:0 0 18px;">4orth Space is a <strong style="color:#fff;">creative social impact space</strong> where impact, creativity, and community intersect.</p>
+          <p style="color:rgba(255,255,255,0.75);line-height:1.85;font-size:0.95rem;margin:0 0 18px;">We design experiences, cultivate creative networks, and partner with organisations to create meaningful, lasting change. Not through what is given, but through <strong style="color:var(--tan);">what people gain.</strong></p>
+          <p style="color:rgba(255,255,255,0.75);line-height:1.85;font-size:0.95rem;margin:0;">Every programme, space, and collaboration is rooted in people, guided by purpose, and designed to create impact that lasts beyond the experience itself.</p>
+        </div>
+      </div>
+
+      <!-- Creative Space -->
+      <div class="wfh-grid" style="display:grid;grid-template-columns:320px 1fr;gap:64px;align-items:start;padding-top:52px;">
+        <div>
+          <span class="section-eyebrow" style="color:var(--tan);background:rgba(255,255,255,0.08);">WFH (Work From Here)</span>
+          <h3 style="font-family:var(--serif);font-size:clamp(1.6rem,2.6vw,2.2rem);font-weight:400;color:#fff;margin:16px 0 0;line-height:1.25;">A home for creatives.<br/><em style="color:var(--tan);">A partner for businesses.</em></h3>
+        </div>
+        <div class="wfh-cards" style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
+          <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.09);border-radius:14px;padding:24px;">
+            <div style="font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--tan);margin-bottom:12px;">Creative Network</div>
+            <p style="color:rgba(255,255,255,0.7);font-size:0.9rem;line-height:1.7;margin:0;">We support a wide network of creatives, connecting them with businesses that need their talent.</p>
+          </div>
+          <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.09);border-radius:14px;padding:24px;">
+            <div style="font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--tan);margin-bottom:12px;">Monthly Activities</div>
+            <p style="color:rgba(255,255,255,0.7);font-size:0.9rem;line-height:1.7;margin:0;">Hands on creative workshops every month; designed to sharpen skills, spark ideas, and build community.</p>
+          </div>
+          <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.09);border-radius:14px;padding:24px;">
+            <div style="font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--tan);margin-bottom:12px;">Programme Partnerships</div>
+            <p style="color:rgba(255,255,255,0.7);font-size:0.9rem;line-height:1.7;margin:0;">We partner with organisations to design and deliver best-in-class creative programmes.</p>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <div style="display:flex;align-items:center;gap:24px;margin-bottom:14px;">
+            <div><img src="images/logo.png" alt="4orth Space" style="height:44px;width:auto;display:block;filter:brightness(0) invert(1);opacity:0.9;" /></div>
+            <div style="width:1px;height:48px;background:rgba(255,255,255,0.15);"></div>
+            <img src="images/logo-secondary.png" alt="4orth" style="height:64px;width:auto;display:block;opacity:0.9;filter:brightness(0) invert(1);" />
+          </div>
+          <p class="footer-brand-desc">A social responsibility and impact house with HQ in Guzape, Abuja. A place for people who want to change things; and for people who just need a space.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Navigate</div>
+          <ul class="footer-links">
+            <li><a href="about.html">Who are we?</a></li>
+            <li><a href="founding.html">Founding 40</a></li>
+            <li><a href="memberships.html">Memberships</a></li>
+            <li><a href="spaces.html">Spaces</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="classes.html">Classes</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Spaces</div>
+          <ul class="footer-links">
+            <li><a href="spaces.html">Flexible Space</a></li>
+            <li><a href="spaces.html">Whole venue</a></li>
+            <li><a href="spaces.html">Conference Room</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <ul class="footer-links">
+            <li><a href="mailto:contact@4orthspace.com">contact@4orthspace.com</a></li>
+            <li><a href="tel:+2349112222501">+234 911 222 2501</a></li>
+            <li><a href="contact.html">Guzape, Abuja</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Portals</div>
+          <ul class="footer-links">
+            <li><a href="member.html">Member</a></li>
+            <li><a href="staff.html">Staff</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 4orth Space. All rights reserved.</span>
+        <span>Abuja &nbsp;|&nbsp; London</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/dist/umd/supabase.js"></script>
+  <script src="portal/config.js?v=202612171315"></script>
+  <script src="portal/portal.js?v=202612171315"></script>
+  <script src="assets/site.js?v=202612171315"></script>
+</body>
+</html>

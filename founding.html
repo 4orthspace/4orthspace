@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Founding 40 — 4orth Space, Guzape, Abuja</title>
+  <meta name="description" content="The Founding 40: our opening offer for the first forty members of 4orth Space." />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css?v=202612171315" />
+</head>
+<body class="page f40-page">
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-left">
+      <a href="index.html" class="nav-logo"><img src="images/logo.png" alt="4orth Space" /></a>
+      <ul class="nav-left-links">
+        <li><a href="about.html">Who are we?</a></li>
+      </ul>
+    </div>
+    <div class="nav-right">
+      <ul class="nav-right-links">
+        <li><a href="founding.html" class="active">Founding 40</a></li>
+        <li><a href="memberships.html">Memberships</a></li>
+        <li><a href="spaces.html">Spaces</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="member.html">Member</a></li>
+        <li><a href="staff.html">Staff</a></li>
+      </ul>
+    </div>
+    <div class="nav-hamburger" onclick="toggleMenu(this)">
+      <span></span><span></span><span></span>
+    </div>
+    <!-- Mobile menu (inside nav so position:absolute works on iOS) -->
+    <div class="nav-mobile-menu" id="mobileMenu">
+      <a href="about.html" onclick="closeMobileMenu()">Who are we?</a>
+      <a href="founding.html" onclick="closeMobileMenu()">Founding 40</a>
+      <a href="memberships.html" onclick="closeMobileMenu()">Memberships</a>
+      <a href="spaces.html" onclick="closeMobileMenu()">Spaces</a>
+      <a href="services.html" onclick="closeMobileMenu()">Services</a>
+      <a href="classes.html" onclick="closeMobileMenu()">Classes</a>
+      <a href="contact.html" onclick="closeMobileMenu()">Contact</a>
+      <a href="member.html">Member</a>
+      <a href="staff.html">Staff</a>
+    </div>
+  </nav>
+
+  <main class="f40">
+
+  <!-- Lobby photo -->
+  <section class="f40-hero" data-hero>
+    <div class="f40-hero-inner">
+      <span class="f40-tag">Now welcoming · Opening offer</span>
+      <h1>Forty keys.<br><em>One</em> has your name on it.</h1>
+      <p>A place to find your focus, whatever that looks like today. Whether you're getting things done, taking a moment for yourself or simply changing your surroundings, there's room for it here.</p>
+      <p class="f40-hero-offer">To celebrate our opening, our first <strong>40 members get complimentary access for a limited time.</strong></p>
+      <p class="f40-hero-sign">Find your focus at 4orth.</p>
+      <div class="f40-hero-actions">
+        <a href="#apply" class="f40-btn">Request your key <span aria-hidden="true">→</span></a>
+        <a href="spaces.html" class="f40-btn f40-btn-ghost">Take a look around</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key rack: one key per seat -->
+  <section class="f40-rack-wrap">
+    <div class="f40-wrap f40-rack-grid">
+      <div>
+        <span class="section-eyebrow">The key rack</span>
+        <h2 class="section-title">Still on the <em>hook</em></h2>
+        <p class="section-body">Every Founding 40 guest gets a key. When the rack is empty, the offer closes for good and new members join at the usual rates.</p>
+        <div class="f40-count">
+          <span class="f40-count-num"><span id="f40Claimed" hidden></span>40</span>
+          <span class="f40-count-text" id="f40CountText">charter seats only. Once they're gone,<br/>the next members join at public rates.</span>
+        </div>
+      </div>
+      <div class="f40-rack" id="f40Rack" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- What comes with your key -->
+  <section class="f40-perks-wrap">
+    <div class="f40-wrap">
+      <span class="section-eyebrow">What comes with your key</span>
+      <h2 class="section-title">Make yourself <em>at home</em></h2>
+      <div class="f40-perks">
+        <div class="f40-perk"><span class="f40-ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 24v-6a6 6 0 0 1 6-6h12a6 6 0 0 1 6 6v6"/><path d="M8 26a4 4 0 0 1 8 0v4h16v-4a4 4 0 0 1 8 0v8a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z"/><path d="M13 38v4M35 38v4"/></svg></span><h3>A seat in the lobby</h3><p>Reserve a work table whenever you come in, or sink into an armchair between calls.</p></div>
+        <div class="f40-perk"><span class="f40-ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 19a23 23 0 0 1 32 0"/><path d="M14 25.5a14 14 0 0 1 20 0"/><path d="M19.5 31.5a6.5 6.5 0 0 1 9 0"/><circle cx="24" cy="37" r="1.6" fill="currentColor"/></svg></span><h3>Unlimited Wi-Fi</h3><p>Stay online all day, with no time limit.</p></div>
+        <div class="f40-perk"><span class="f40-ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18h20v10a10 10 0 0 1-10 10h0a10 10 0 0 1-10-10z"/><path d="M32 21h3a4 4 0 0 1 0 8h-3"/><path d="M17 8c0 2 2 2 2 4M23 8c0 2 2 2 2 4"/><path d="M10 42h24"/></svg></span><h3>The rooftop bar</h3><p>Coffee, food and drinks from the bar upstairs, whenever you need a break.</p></div>
+        <div class="f40-perk"><span class="f40-ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h28a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H22l-8 7v-7H8a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4z"/><path d="M14 22h.01M22 22h.01M30 22h.01" stroke-width="3"/></svg></span><h3>A say in the house</h3><p>Founding guests shape 4orth: tell us what works and we'll build it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How check-in works + the form -->
+  <section class="f40-apply" id="apply">
+    <div class="f40-wrap f40-apply-grid">
+      <div class="f40-apply-side">
+        <span class="section-eyebrow">Checking in is easy</span>
+        <h2 class="section-title">Three steps to the <em>lobby</em></h2>
+        <ol class="f40-steps">
+          <li><b>Fill in your guest card.</b> It takes about two minutes.</li>
+          <li><b>We confirm your seat.</b> Usually within two days, by WhatsApp or email.</li>
+          <li><b>Collect your key.</b> Come in on your first visit and we'll show you around.</li>
+        </ol>
+        <div class="f40-stamp" aria-hidden="true"><span>Free</span><small>for a limited time<br>no card needed</small></div>
+      </div>
+      <div class="f40-card">
+          <form class="signup-form" id="foundingForm" onsubmit="submitFounding(event)">
+            <span class="section-eyebrow" style="margin-bottom:6px;">Guest registration</span>
+            <h3 class="f40-card-title">Fill in your guest card</h3>
+            <div class="field">
+              <label for="f40Name">Full name</label>
+              <input type="text" id="f40Name" placeholder="Your name" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="f40Email">Email</label>
+              <input type="email" id="f40Email" placeholder="you@email.com" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label for="f40Whatsapp">Phone / WhatsApp</label>
+              <input type="tel" id="f40Whatsapp" placeholder="+234 …" autocomplete="tel" required />
+            </div>
+            <div class="field">
+              <label for="f40Work">What do you do?</label>
+              <input type="text" id="f40Work" placeholder="e.g. Designer, founder, writer" required />
+            </div>
+            <div class="f40-row">
+              <div class="field">
+                <label for="f40Days">Days a week you'd come</label>
+                <select id="f40Days" required>
+                  <option>1–2 days</option>
+                  <option>3–4 days</option>
+                  <option>Most days</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f40Start">Preferred start</label>
+                <select id="f40Start" required>
+                  <option>As soon as you open</option>
+                  <option>Within two weeks</option>
+                  <option>Within a month</option>
+                  <option>Just exploring</option>
+                </select>
+              </div>
+            </div>
+            <div class="f40-row">
+              <div class="field">
+                <label for="f40VisitDate">First visit date</label>
+                <input type="date" id="f40VisitDate" required />
+              </div>
+              <div class="field">
+                <label for="f40VisitTime">First visit time</label>
+                <select id="f40VisitTime" required>
+                  <option>9:00 AM</option>
+                  <option>10:00 AM</option>
+                  <option>11:00 AM</option>
+                  <option>12:00 PM</option>
+                  <option>1:00 PM</option>
+                  <option>2:00 PM</option>
+                  <option>3:00 PM</option>
+                  <option>4:00 PM</option>
+                  <option>5:00 PM</option>
+                  <option>6:00 PM</option>
+                  <option>7:00 PM</option>
+                  <option>8:00 PM</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f40Why">What are you working on? <span style="text-transform:none;letter-spacing:0;font-weight:400;color:var(--muted);">(and why you want in)</span></label>
+              <textarea id="f40Why" rows="3" placeholder="A line or two: the kind of work you'd bring into the space."></textarea>
+            </div>
+            <label class="f40-check"><input type="checkbox" id="f40Consent" required /> <span>I'd like a charter seat and I'm happy for 4orth to contact me about the trial.</span></label>
+            <label class="f40-check"><input type="checkbox" id="f40Pics" required /> <span>I've read and agree to the <a href="#f40Policy">picture &amp; video policy</a>.</span></label>
+            <button type="submit" class="signup-submit f40-submit"><span>Request my key</span> <span class="f40-bell" aria-hidden="true">🛎️</span></button>
+            <p class="signup-whatsapp-note">Only forty keys. We reply to every guest, usually within two days.</p>
+          </form>
+          <div id="foundingSuccess" style="display:none;text-align:center;padding:40px 0;">
+            <div style="width:52px;height:52px;border-radius:50%;border:2px solid var(--brand);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="var(--brand)" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h3 style="font-family:var(--serif);font-size:1.4rem;font-weight:400;color:var(--text);margin:0 0 8px;" id="f40DoneTitle">Almost there</h3>
+            <p style="font-size:14px;color:var(--muted);line-height:1.6;margin:0;" id="f40DoneText">Send the WhatsApp message to finish registering. Our team will confirm your seat.</p>
+          </div>
+        </div>
+    </div>
+    <div class="f40-wrap">
+      <div id="f40Policy" class="f40-etiquette">
+        <div class="f40-etiquette-title">House etiquette · Pictures &amp; video</div>
+        <p>To protect every member's privacy and focus, filming at 4orth is limited to close-ups. You may photograph or film your own desk and laptop, your drinks, and details of the space and its design. Please don't shoot vlogs, pan across the general work area, or capture other members, their screens or their conversations. If you're unsure, ask the team first.</p>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <div style="display:flex;align-items:center;gap:24px;margin-bottom:14px;">
+            <div><img src="images/logo.png" alt="4orth Space" style="height:44px;width:auto;display:block;filter:brightness(0) invert(1);opacity:0.9;" /></div>
+            <div style="width:1px;height:48px;background:rgba(255,255,255,0.15);"></div>
+            <img src="images/logo-secondary.png" alt="4orth" style="height:64px;width:auto;display:block;opacity:0.9;filter:brightness(0) invert(1);" />
+          </div>
+          <p class="footer-brand-desc">A social responsibility and impact house with HQ in Guzape, Abuja. A place for people who want to change things; and for people who just need a space.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Navigate</div>
+          <ul class="footer-links">
+            <li><a href="about.html">Who are we?</a></li>
+            <li><a href="founding.html">Founding 40</a></li>
+            <li><a href="memberships.html">Memberships</a></li>
+            <li><a href="spaces.html">Spaces</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="classes.html">Classes</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Spaces</div>
+          <ul class="footer-links">
+            <li><a href="spaces.html">Flexible Space</a></li>
+            <li><a href="spaces.html">Whole venue</a></li>
+            <li><a href="spaces.html">Conference Room</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <ul class="footer-links">
+            <li><a href="mailto:contact@4orthspace.com">contact@4orthspace.com</a></li>
+            <li><a href="tel:+2349112222501">+234 911 222 2501</a></li>
+            <li><a href="contact.html">Guzape, Abuja</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Portals</div>
+          <ul class="footer-links">
+            <li><a href="member.html">Member</a></li>
+            <li><a href="staff.html">Staff</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 4orth Space. All rights reserved.</span>
+        <span>Abuja &nbsp;|&nbsp; London</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/dist/umd/supabase.js"></script>
+  <script src="portal/config.js?v=202612171315"></script>
+  <script src="portal/portal.js?v=202612171315"></script>
+  <script src="assets/site.js?v=202612171315"></script>
+</body>
+</html>
